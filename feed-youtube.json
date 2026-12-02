@@ -1,64 +1,55 @@
 {
-  "generatedAt": "2026-12-01T15:05:04.196Z",
+  "generatedAt": "2026-12-02T20:48:58.200Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
       "channel": "YC Startup School",
-      "title": "How To Build The Future: Supabase",
-      "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
-      "videoId": "B73FE9Pypt0",
-      "publishedAt": "2026-11-30T15:00:16Z",
-      "description": "Supabase (S20) is a backend-as-a-service built around Postgres and it's completely changed the way companies manage their ..."
+      "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
+      "videoId": "78uR65ljtUU",
+      "publishedAt": "2026-12-02T17:45:54Z",
+      "description": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build ..."
     },
     {
       "source": "youtube",
-      "channel": "Stripe Sessions",
-      "title": "How three nonprofits turn donations into action",
-      "url": "https://www.youtube.com/watch?v=J6zUio1oOrE",
-      "videoId": "J6zUio1oOrE",
-      "publishedAt": "2026-12-01T14:05:22Z",
-      "description": "charity: water, Children International, and Friends of the High Line share how they use Stripe to accept donations in support of ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Stripe Sessions",
-      "title": "Gamma&#39;s path to $100M ARR",
-      "url": "https://www.youtube.com/watch?v=1_W21ZDr17M",
-      "videoId": "1_W21ZDr17M",
-      "publishedAt": "2026-10-21T17:32:40Z",
-      "description": "A conversation with Grant Lee, Gamma cofounder and CEO, on rebuilding their product and scaling to exceed $100 million ARR ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Stripe Sessions",
-      "title": "Sea founder and CEO Forrest Li in conversation with Tyler Bryson",
-      "url": "https://www.youtube.com/watch?v=CEYGln3s9MM",
-      "videoId": "CEYGln3s9MM",
-      "publishedAt": "2026-09-03T05:50:59Z",
-      "description": "Sea founder and CEO Forrest Li joins Stripe Chief Revenue Officer Tyler Bryson for a fireside chat at Stripe Tour Singapore."
+      "channel": "YC Startup School",
+      "title": "Paul Graham: Startups Are in the Perfect Position",
+      "url": "https://www.youtube.com/watch?v=7t-cUDouVkw",
+      "videoId": "7t-cUDouVkw",
+      "publishedAt": "2026-12-01T18:36:01Z",
+      "description": "\"Startups are in the perfect position. They've got nothing to lose. They're these little mosquitoes whizzing around instead of giant ..."
     },
     {
       "source": "youtube",
       "channel": "Lex Fridman",
-      "title": "Psychiatry, Insane Asylums, Mental Illness, ECT, Lobotomies, Freud &amp; Jung | Lex Fridman Podcast #502",
-      "url": "https://www.youtube.com/watch?v=s7d2d8FhevU",
-      "videoId": "s7d2d8FhevU",
-      "publishedAt": "2026-09-17T00:34:47Z",
-      "description": "Andrew Scull is a historian of psychiatry. Thank you for listening ❤ Check out our sponsors: ..."
+      "title": "Danger of Superintelligent AI | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "videoId": "69lmLakvDdE",
+      "publishedAt": "2026-12-01T20:53:53Z",
+      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, ..."
     },
     {
       "source": "youtube",
-      "channel": "Dwarkesh Podcast",
-      "title": "JAY DWARKADHISH DWARKADHISH STATUS THAKAR KRISHNA MURLIDHAR",
-      "url": "https://www.youtube.com/watch?v=2HFCOyhVVnY",
-      "videoId": "2HFCOyhVVnY",
-      "publishedAt": "2024-09-28T19:36:39Z",
-      "description": ""
+      "channel": "Lex Fridman",
+      "title": "Taiwan: The Most Epic Night Market Experience w/ Jensen Huang | Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
+      "videoId": "FGCP2F_7rQk",
+      "publishedAt": "2026-10-13T21:26:16Z",
+      "description": "I've been traveling the world a bit. One of the most incredible experiences was getting to visit Taiwan with Jensen Huang."
+    },
+    {
+      "source": "youtube",
+      "channel": "Google DeepMind",
+      "title": "CellGemma: Simulating how cells respond to drugs",
+      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+      "videoId": "OMJP67YRNXc",
+      "publishedAt": "2026-12-01T17:05:42Z",
+      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 6
+    "youtubeVideos": 5
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
