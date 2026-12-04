@@ -1,55 +1,46 @@
 {
-  "generatedAt": "2026-12-02T20:48:58.200Z",
+  "generatedAt": "2026-12-04T00:27:27.908Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
-      "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
-      "videoId": "78uR65ljtUU",
-      "publishedAt": "2026-12-02T17:45:54Z",
-      "description": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build ..."
+      "channel": "Sequoia AI Ascent",
+      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
+      "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
+      "videoId": "tRaFbDFBl_A",
+      "publishedAt": "2026-11-24T13:00:22Z",
+      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, ..."
     },
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Paul Graham: Startups Are in the Perfect Position",
-      "url": "https://www.youtube.com/watch?v=7t-cUDouVkw",
-      "videoId": "7t-cUDouVkw",
-      "publishedAt": "2026-12-01T18:36:01Z",
-      "description": "\"Startups are in the perfect position. They've got nothing to lose. They're these little mosquitoes whizzing around instead of giant ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "Danger of Superintelligent AI | Lex Fridman Podcast #506",
-      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "videoId": "69lmLakvDdE",
-      "publishedAt": "2026-12-01T20:53:53Z",
-      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "Taiwan: The Most Epic Night Market Experience w/ Jensen Huang | Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
-      "videoId": "FGCP2F_7rQk",
-      "publishedAt": "2026-10-13T21:26:16Z",
-      "description": "I've been traveling the world a bit. One of the most incredible experiences was getting to visit Taiwan with Jensen Huang."
+      "channel": "Figma Config",
+      "title": "The Figma canvas is now in ChatGPT | Figma",
+      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+      "videoId": "nN06-Rq774Y",
+      "publishedAt": "2026-12-03T20:17:10Z",
+      "description": "The Figma canvas is now directly in ChatGPT → Collaborate with your team live on the canvas while in ChatGPT → Select any ..."
     },
     {
       "source": "youtube",
       "channel": "Google DeepMind",
-      "title": "CellGemma: Simulating how cells respond to drugs",
-      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
-      "videoId": "OMJP67YRNXc",
-      "publishedAt": "2026-12-01T17:05:42Z",
-      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an ..."
+      "title": "AI, jobs and the future of the economy",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "videoId": "XIuZWuY_MB0",
+      "publishedAt": "2026-12-03T18:09:58Z",
+      "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Google DeepMind",
+      "title": "How AI is finding the hidden rules of the human brain",
+      "url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
+      "videoId": "K8rdrWQRd20",
+      "publishedAt": "2026-11-24T17:51:08Z",
+      "description": "The human brain remains one of the greatest unsolved mysteries in science. We have roughly 86 billion neurons firing in a way ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 5
+    "youtubeVideos": 4
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
