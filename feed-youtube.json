@@ -1,55 +1,64 @@
 {
-  "generatedAt": "2026-12-05T06:50:02.256Z",
+  "generatedAt": "2026-12-06T06:37:39.250Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Building Rockets to Industrialize Space",
-      "url": "https://www.youtube.com/watch?v=FZcj_5EorEU",
-      "videoId": "FZcj_5EorEU",
-      "publishedAt": "2026-12-04T23:50:36Z",
-      "description": "RATLOG (YC F26) is building reusable heavy-lift rockets to give satellite companies more ways to get to orbit. During the batch ..."
+      "channel": "Sequoia AI Ascent",
+      "title": "The Boomerang CEO(s): With MongoDB’s Dev Ittycheria",
+      "url": "https://www.youtube.com/watch?v=uMO3zS5FLoc",
+      "videoId": "uMO3zS5FLoc",
+      "publishedAt": "2026-11-18T13:00:37Z",
+      "description": "Dev Ittycheria ran MongoDB for 11 years, took it from about $35 million in revenue to more than $2.3 billion, and retired."
     },
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Inside The Startup Connecting Bluetooth To Space",
-      "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
-      "videoId": "O2NZbIlHUB4",
-      "publishedAt": "2026-12-04T15:00:29Z",
-      "description": "Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth ..."
+      "channel": "Stripe Sessions",
+      "title": "Product keynote | How AI is changing SaaS products, pricing, and growth",
+      "url": "https://www.youtube.com/watch?v=RLwtsHktVo8",
+      "videoId": "RLwtsHktVo8",
+      "publishedAt": "2026-11-10T16:01:44Z",
+      "description": "Neetika Bansal, Aakash Sahney, and other Stripe product leaders share how SaaS platforms can grow payments revenue, ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Stripe Sessions",
+      "title": "Fireside | John Collison and Sam Gerstenzang on building companies with AI",
+      "url": "https://www.youtube.com/watch?v=S1sQdg5_sbw",
+      "videoId": "S1sQdg5_sbw",
+      "publishedAt": "2026-11-10T16:00:19Z",
+      "description": "Stripe Cofounder John Collison talks with Sam Gerstenzang, Cofounder of Boulton & Watt—the startup incubator behind vertical ..."
     },
     {
       "source": "youtube",
       "channel": "Figma Config",
-      "title": "Designer Breaks Down the Psychology of Movie Posters",
-      "url": "https://www.youtube.com/watch?v=ns7PC1o3eQY",
-      "videoId": "ns7PC1o3eQY",
-      "publishedAt": "2026-11-25T14:56:46Z",
-      "description": "Figma worked with movie poster designer, Juan Luis Garcia (whose worked at A24, Lionsgate, HBO and more), to break down the ..."
+      "title": "Sony Music &amp; VH1 Designer Breaks Down The Psychology Behind Album Covers",
+      "url": "https://www.youtube.com/watch?v=W-rpbTb05vE",
+      "videoId": "W-rpbTb05vE",
+      "publishedAt": "2026-12-05T19:06:38Z",
+      "description": "Figma tracked the eyes of 40 people on some of the most famous album covers ever created to see how they were designed to ..."
     },
     {
       "source": "youtube",
-      "channel": "Google DeepMind",
-      "title": "How 1 photo can teach a robot a brand-new task",
-      "url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
-      "videoId": "3fdXzARBH3s",
-      "publishedAt": "2026-12-04T14:51:39Z",
-      "description": ""
+      "channel": "Lex Fridman",
+      "title": "GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &amp; Money | Lex Fridman Podcast #505",
+      "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
+      "videoId": "v1X9Fqs5a14",
+      "publishedAt": "2026-11-19T03:15:09Z",
+      "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent ..."
     },
     {
       "source": "youtube",
-      "channel": "South Park Commons (Minus One)",
-      "title": "Building India&#39;s Biggest Starup | Flipkart: The Breakthroughs &amp; Lessons | Binny Bansal",
-      "url": "https://www.youtube.com/watch?v=cFEcX7puoDM",
-      "videoId": "cFEcX7puoDM",
-      "publishedAt": "2026-12-04T06:14:50Z",
-      "description": "It was 2007, and most people in India had never bought anything online. But the two software engineers saw an opportunity to ..."
+      "channel": "Lex Fridman",
+      "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
+      "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
+      "videoId": "2hJkprFnzhY",
+      "publishedAt": "2026-11-10T23:52:20Z",
+      "description": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 5
+    "youtubeVideos": 6
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
