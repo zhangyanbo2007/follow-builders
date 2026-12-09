@@ -1,37 +1,46 @@
 {
-  "generatedAt": "2026-12-08T10:22:34.622Z",
+  "generatedAt": "2026-12-09T10:27:38.814Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
       "channel": "YC Startup School",
-      "title": "Thank you for an amazing time Taipei 🇹🇼",
-      "url": "https://www.youtube.com/watch?v=wWvvTEZN1SU",
-      "videoId": "wWvvTEZN1SU",
-      "publishedAt": "2026-12-08T02:09:32Z",
-      "description": ""
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "videoId": "kVrbqGu1NQM",
+      "publishedAt": "2026-12-08T23:00:12Z",
+      "description": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud. At Startup School Taipei, co-founder Michael ..."
     },
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "The First Bluetooth Connection to Space",
-      "url": "https://www.youtube.com/watch?v=IK9YQrcP9K8",
-      "videoId": "IK9YQrcP9K8",
-      "publishedAt": "2026-12-07T18:56:55Z",
-      "description": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part. After separating from the rocket, ..."
+      "channel": "Sequoia AI Ascent",
+      "title": "Waymo-fying People: The Egocentric Data Bet | Josh Gao, Mecka",
+      "url": "https://www.youtube.com/watch?v=qGZdj0ygD9s",
+      "videoId": "qGZdj0ygD9s",
+      "publishedAt": "2026-11-05T19:15:27Z",
+      "description": "When Mecka started, most robot data came from teleoperation, and it couldn't scale. Josh Gao bet on egocentric data instead: ..."
     },
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Robotics Hype vs. Reality | YC Paper Club",
-      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
-      "videoId": "JPt21ArQ8Ec",
-      "publishedAt": "2026-12-07T15:00:29Z",
-      "description": "This week's Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars ..."
+      "channel": "Sequoia AI Ascent",
+      "title": "A Model For Everyone: How Ronak From Trajectory Is Building Products For Continual Learning",
+      "url": "https://www.youtube.com/watch?v=32vxW6GMeLY",
+      "videoId": "32vxW6GMeLY",
+      "publishedAt": "2026-11-05T13:00:07Z",
+      "description": "Today's agents are stuck in what Ronak Malde calls “pseudo continual learning”: intelligent, but updated in offline batches, like a ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Google DeepMind",
+      "title": "Nano Banana 3: Built for creative work",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "videoId": "Np09kWcQXzU",
+      "publishedAt": "2026-12-08T16:56:53Z",
+      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 3
+    "youtubeVideos": 4
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
