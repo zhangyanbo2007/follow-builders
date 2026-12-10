@@ -1,46 +1,55 @@
 {
-  "generatedAt": "2026-12-09T10:27:38.814Z",
+  "generatedAt": "2026-12-10T13:46:23.855Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
-      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
-      "videoId": "kVrbqGu1NQM",
-      "publishedAt": "2026-12-08T23:00:12Z",
-      "description": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud. At Startup School Taipei, co-founder Michael ..."
+      "channel": "Stripe Sessions",
+      "title": "How three nonprofits turn donations into action",
+      "url": "https://www.youtube.com/watch?v=J6zUio1oOrE",
+      "videoId": "J6zUio1oOrE",
+      "publishedAt": "2026-12-01T14:05:22Z",
+      "description": "charity: water, Children International, and Friends of the High Line share how they use Stripe to accept donations in support of ..."
     },
     {
       "source": "youtube",
-      "channel": "Sequoia AI Ascent",
-      "title": "Waymo-fying People: The Egocentric Data Bet | Josh Gao, Mecka",
-      "url": "https://www.youtube.com/watch?v=qGZdj0ygD9s",
-      "videoId": "qGZdj0ygD9s",
-      "publishedAt": "2026-11-05T19:15:27Z",
-      "description": "When Mecka started, most robot data came from teleoperation, and it couldn't scale. Josh Gao bet on egocentric data instead: ..."
+      "channel": "Stripe Sessions",
+      "title": "Gamma&#39;s path to $100M ARR",
+      "url": "https://www.youtube.com/watch?v=1_W21ZDr17M",
+      "videoId": "1_W21ZDr17M",
+      "publishedAt": "2026-10-21T17:32:40Z",
+      "description": "A conversation with Grant Lee, Gamma cofounder and CEO, on rebuilding their product and scaling to exceed $100 million ARR ..."
     },
     {
       "source": "youtube",
-      "channel": "Sequoia AI Ascent",
-      "title": "A Model For Everyone: How Ronak From Trajectory Is Building Products For Continual Learning",
-      "url": "https://www.youtube.com/watch?v=32vxW6GMeLY",
-      "videoId": "32vxW6GMeLY",
-      "publishedAt": "2026-11-05T13:00:07Z",
-      "description": "Today's agents are stuck in what Ronak Malde calls “pseudo continual learning”: intelligent, but updated in offline batches, like a ..."
+      "channel": "Stripe Sessions",
+      "title": "Sea founder and CEO Forrest Li in conversation with Tyler Bryson",
+      "url": "https://www.youtube.com/watch?v=CEYGln3s9MM",
+      "videoId": "CEYGln3s9MM",
+      "publishedAt": "2026-09-03T05:50:59Z",
+      "description": "Sea founder and CEO Forrest Li joins Stripe Chief Revenue Officer Tyler Bryson for a fireside chat at Stripe Tour Singapore."
     },
     {
       "source": "youtube",
-      "channel": "Google DeepMind",
-      "title": "Nano Banana 3: Built for creative work",
-      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "videoId": "Np09kWcQXzU",
-      "publishedAt": "2026-12-08T16:56:53Z",
-      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over ..."
+      "channel": "Figma Config",
+      "title": "Manage AI credits in Figma",
+      "url": "https://www.youtube.com/watch?v=_rVt6OY0vrw",
+      "videoId": "_rVt6OY0vrw",
+      "publishedAt": "2026-12-09T16:30:07Z",
+      "description": "As an admin, you hold the key to your team's AI credit access and can track their usage, too. Try not to let the power go to your ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Dwarkesh Podcast",
+      "title": "JAY DWARKADHISH DWARKADHISH STATUS THAKAR KRISHNA MURLIDHAR",
+      "url": "https://www.youtube.com/watch?v=2HFCOyhVVnY",
+      "videoId": "2HFCOyhVVnY",
+      "publishedAt": "2024-09-28T19:36:39Z",
+      "description": ""
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 5
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
