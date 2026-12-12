@@ -1,82 +1,55 @@
 {
-  "generatedAt": "2026-12-11T14:17:07.095Z",
+  "generatedAt": "2026-12-12T14:09:50.962Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Figma Config",
-      "title": "Build with full context using Code Layers and Specs",
-      "url": "https://www.youtube.com/watch?v=ZjnmbxmmfPM",
-      "videoId": "ZjnmbxmmfPM",
-      "publishedAt": "2026-12-11T01:00:20Z",
-      "description": "Specs and code layers keep your research, requirements, designs, and prototypes together on the canvas, so every iteration ..."
+      "channel": "YC Startup School",
+      "title": "Building a Cargo Plane With No Pilot",
+      "url": "https://www.youtube.com/watch?v=_3gYwLZ-9Ms",
+      "videoId": "_3gYwLZ-9Ms",
+      "publishedAt": "2026-12-11T17:16:51Z",
+      "description": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Sequoia AI Ascent",
+      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
+      "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
+      "videoId": "tRaFbDFBl_A",
+      "publishedAt": "2026-11-24T13:00:22Z",
+      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, ..."
     },
     {
       "source": "youtube",
       "channel": "Figma Config",
-      "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
-      "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
-      "videoId": "fGh48uaLH3k",
-      "publishedAt": "2026-12-10T17:00:14Z",
-      "description": "You can now prototype with Figma agent, apply easing and timing variables for prototype transitions, and set autoplay and ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
-      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "videoId": "69lmLakvDdE",
-      "publishedAt": "2026-12-01T20:53:53Z",
-      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "Inside Taiwan&#39;s Night Markets &amp; AI Revolution w/ Jensen Huang &amp; Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
-      "videoId": "FGCP2F_7rQk",
-      "publishedAt": "2026-10-13T21:26:16Z",
-      "description": "I've been traveling the world a bit. One of the most incredible experiences was getting to visit Taiwan with Jensen Huang."
+      "title": "The Figma canvas is now in ChatGPT | Figma",
+      "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+      "videoId": "nN06-Rq774Y",
+      "publishedAt": "2026-12-03T20:17:10Z",
+      "description": "The Figma canvas is now directly in ChatGPT → Collaborate with your team live on the canvas while in ChatGPT → Select any ..."
     },
     {
       "source": "youtube",
       "channel": "Google DeepMind",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "url": "https://www.youtube.com/watch?v=660frlJUsBM",
-      "videoId": "660frlJUsBM",
-      "publishedAt": "2026-12-11T12:24:09Z",
-      "description": ""
-    },
-    {
-      "source": "youtube",
-      "channel": "Google DeepMind",
-      "title": "CellGemma: Simulating how cells respond to drugs",
-      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
-      "videoId": "OMJP67YRNXc",
-      "publishedAt": "2026-12-01T17:05:42Z",
-      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an ..."
+      "title": "AI, jobs and the future of the economy",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "videoId": "XIuZWuY_MB0",
+      "publishedAt": "2026-12-03T18:09:58Z",
+      "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor ..."
     },
     {
       "source": "youtube",
       "channel": "South Park Commons (Minus One)",
-      "title": "Tony Zhao: The Robotics Industry is Too Focused on AI Models",
-      "url": "https://www.youtube.com/watch?v=eDC0u_M-KHQ",
-      "videoId": "eDC0u_M-KHQ",
-      "publishedAt": "2026-12-10T16:35:30Z",
-      "description": "Every couple of years, a new type of AI model becomes the next big thing in robotics. But Tony Zhao, cofounder and CEO of ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "South Park Commons (Minus One)",
-      "title": "Why the Future of Robotics Starts With Laundry | Tony Zhao, Sunday Robotics",
-      "url": "https://www.youtube.com/watch?v=15veevmbVAM",
-      "videoId": "15veevmbVAM",
-      "publishedAt": "2026-12-10T15:00:08Z",
-      "description": "The home is arguably the most challenging environment for a robot. Every home is different, everyday objects are incredibly ..."
+      "title": "Why Sunday Robotics Takes Design Cues From Human Fashion",
+      "url": "https://www.youtube.com/watch?v=_zuPXQIhQ-s",
+      "videoId": "_zuPXQIhQ-s",
+      "publishedAt": "2026-12-11T15:24:27Z",
+      "description": "Building a robot that works is one thing. Building one that people want to live with is another."
     }
   ],
   "stats": {
-    "youtubeVideos": 8
+    "youtubeVideos": 5
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
