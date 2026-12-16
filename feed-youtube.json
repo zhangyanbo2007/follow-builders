@@ -1,73 +1,46 @@
 {
-  "generatedAt": "2026-12-15T18:59:09.350Z",
+  "generatedAt": "2026-12-16T11:24:35.037Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
       "channel": "YC Startup School",
-      "title": "AI Startups Need To Find Product Market Fit Every Quarter",
-      "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
-      "videoId": "cg-hhrSNXtg",
-      "publishedAt": "2026-12-15T15:00:13Z",
-      "description": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual ..."
+      "title": "The Best Startup Ideas Pick You",
+      "url": "https://www.youtube.com/watch?v=b4smxP8kHJo",
+      "videoId": "b4smxP8kHJo",
+      "publishedAt": "2026-12-15T22:13:03Z",
+      "description": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on ..."
     },
     {
       "source": "youtube",
-      "channel": "Sequoia AI Ascent",
-      "title": "Mecka’s Founders Came From Cloud Kitchens and Crypto, Not Robotics",
-      "url": "https://www.youtube.com/watch?v=wVXczLJ1cgI",
-      "videoId": "wVXczLJ1cgI",
-      "publishedAt": "2026-11-03T20:45:07Z",
-      "description": "Josh Gao was building a Toast for cloud kitchens and installing restaurant kiosks overnight in rural Rochester. His co-founder built ..."
+      "channel": "YC Startup School",
+      "title": "Thank you for an amazing time Taipei 🇹🇼",
+      "url": "https://www.youtube.com/watch?v=wWvvTEZN1SU",
+      "videoId": "wWvvTEZN1SU",
+      "publishedAt": "2026-12-08T02:09:32Z",
+      "description": ""
     },
     {
       "source": "youtube",
       "channel": "Figma Config",
-      "title": "From Design to Code with Figma MCP",
-      "url": "https://www.youtube.com/watch?v=1JFiJnMKF04",
-      "videoId": "1JFiJnMKF04",
-      "publishedAt": "2026-12-15T13:50:07Z",
-      "description": "The Figma MCP server brings design context from your canvas into your AI coding assistant, including layout, variables, and ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis &amp; Complexity Theory | Lex Fridman Podcast #503",
-      "url": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
-      "videoId": "ZAzWPE9CItg",
-      "publishedAt": "2026-10-26T22:51:51Z",
-      "description": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the ..."
+      "title": "Use video reference when animating with the Figma agent",
+      "url": "https://www.youtube.com/watch?v=cl7ZxdG6AUc",
+      "videoId": "cl7ZxdG6AUc",
+      "publishedAt": "2026-12-15T21:44:57Z",
+      "description": "You can now use video reference when creating animations with the Figma agent. Drag and drop your video reference on the ..."
     },
     {
       "source": "youtube",
       "channel": "Google DeepMind",
-      "title": "Making a track with Mathame and Lyria 4",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "videoId": "7xRooahzm-8",
-      "publishedAt": "2026-12-15T17:57:04Z",
-      "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Google DeepMind",
-      "title": "Behind the scenes of Dear Upstairs Neighbors",
-      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
-      "videoId": "PG61RxSb-Sk",
-      "publishedAt": "2026-12-14T21:03:59Z",
-      "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "South Park Commons (Minus One)",
-      "title": "You Don&#39;t Need $100M to Build a Great Company",
-      "url": "https://www.youtube.com/watch?v=MmJDpey6W1I",
-      "videoId": "MmJDpey6W1I",
-      "publishedAt": "2026-12-14T18:37:31Z",
-      "description": "How much money do you really need to start a great company? Throughout their first year of building Sunday, their investor ..."
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "videoId": "gDcIGyv1BKI",
+      "publishedAt": "2026-12-16T10:28:33Z",
+      "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 7
+    "youtubeVideos": 4
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
