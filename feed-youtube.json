@@ -1,46 +1,91 @@
 {
-  "generatedAt": "2026-12-16T11:24:35.037Z",
+  "generatedAt": "2026-12-17T05:11:15.717Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
       "channel": "YC Startup School",
-      "title": "The Best Startup Ideas Pick You",
-      "url": "https://www.youtube.com/watch?v=b4smxP8kHJo",
-      "videoId": "b4smxP8kHJo",
-      "publishedAt": "2026-12-15T22:13:03Z",
-      "description": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on ..."
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "videoId": "kVrbqGu1NQM",
+      "publishedAt": "2026-12-08T23:00:12Z",
+      "description": "Ollama (YC W21) lets developers run open-source AI models on their own laptops with one command. 10 million developers and ..."
     },
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Thank you for an amazing time Taipei 🇹🇼",
-      "url": "https://www.youtube.com/watch?v=wWvvTEZN1SU",
-      "videoId": "wWvvTEZN1SU",
-      "publishedAt": "2026-12-08T02:09:32Z",
-      "description": ""
+      "channel": "Sequoia AI Ascent",
+      "title": "Waymo-fying People: The Egocentric Data Bet | Josh Gao, Mecka",
+      "url": "https://www.youtube.com/watch?v=qGZdj0ygD9s",
+      "videoId": "qGZdj0ygD9s",
+      "publishedAt": "2026-11-05T19:15:27Z",
+      "description": "When Mecka started, most robot data came from teleoperation, and it couldn't scale. Josh Gao bet on egocentric data instead: ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Sequoia AI Ascent",
+      "title": "A Model For Everyone: How Ronak From Trajectory Is Building Products For Continual Learning",
+      "url": "https://www.youtube.com/watch?v=32vxW6GMeLY",
+      "videoId": "32vxW6GMeLY",
+      "publishedAt": "2026-11-05T13:00:07Z",
+      "description": "Today's agents are stuck in what Ronak Malde calls “pseudo continual learning”: intelligent, but updated in offline batches, like a ..."
     },
     {
       "source": "youtube",
       "channel": "Figma Config",
-      "title": "Use video reference when animating with the Figma agent",
-      "url": "https://www.youtube.com/watch?v=cl7ZxdG6AUc",
-      "videoId": "cl7ZxdG6AUc",
-      "publishedAt": "2026-12-15T21:44:57Z",
-      "description": "You can now use video reference when creating animations with the Figma agent. Drag and drop your video reference on the ..."
+      "title": "How to Build Community Riffs with Code Layers | Figma on Figma",
+      "url": "https://www.youtube.com/watch?v=w2DN3XhUO5w",
+      "videoId": "w2DN3XhUO5w",
+      "publishedAt": "2026-12-16T20:00:17Z",
+      "description": "Welcome to Figma on Figma, the series where we show how we use our own products in our everyday work. In this episode ..."
     },
     {
       "source": "youtube",
       "channel": "Google DeepMind",
-      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
-      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
-      "videoId": "gDcIGyv1BKI",
-      "publishedAt": "2026-12-16T10:28:33Z",
-      "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, ..."
+      "title": "Edit stems &amp; extend tracks | How to with Lyria 4 (Ep. 2)",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "videoId": "a22ukUDFHgY",
+      "publishedAt": "2026-12-16T18:15:50Z",
+      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Google DeepMind",
+      "title": "Build a track with audio &amp; edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "videoId": "kqsnjxIbCTg",
+      "publishedAt": "2026-12-16T12:05:24Z",
+      "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "South Park Commons (Minus One)",
+      "title": "Why the Home Is the Perfect Training Ground for Physical AGI",
+      "url": "https://www.youtube.com/watch?v=151To_Xs9Xo",
+      "videoId": "151To_Xs9Xo",
+      "publishedAt": "2026-12-16T19:27:37Z",
+      "description": "You don't need to solve physical AGI to build a useful home robot."
+    },
+    {
+      "source": "youtube",
+      "channel": "South Park Commons (Minus One)",
+      "title": "Sunday CEO: Your First Hires Will Shape Your Company’s Culture",
+      "url": "https://www.youtube.com/watch?v=7SRzq0tiZUg",
+      "videoId": "7SRzq0tiZUg",
+      "publishedAt": "2026-12-16T19:19:36Z",
+      "description": "When Tony Zhao was building Sunday out of a house, there wasn't much glamour in joining the company. But Tony believes ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "South Park Commons (Minus One)",
+      "title": "You Can&#39;t Prompt Your Way to Solving Individual Alignment | Aesona Founders",
+      "url": "https://www.youtube.com/watch?v=z8a8UPFswPM",
+      "videoId": "z8a8UPFswPM",
+      "publishedAt": "2026-12-16T12:00:01Z",
+      "description": "What if the problem with AI isn't that it's not smart enough, but that it isn't you enough? Ian and Jason, co-founders of Aesona, ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 9
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
