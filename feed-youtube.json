@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-18T04:38:31.216Z",
+  "generatedAt": "2026-12-19T04:30:15.685Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Figma Config",
-      "title": "Figma for Edu: 3D transform and Motion holiday workshop",
-      "url": "https://www.youtube.com/watch?v=JG8BFq1ERkw",
-      "videoId": "JG8BFq1ERkw",
-      "publishedAt": "2026-12-17T18:13:45Z",
-      "description": "In this Figma for EDU Holiday Workshop, we walk through the new 3D Transform tool and Figma Motion to design and build ..."
+      "channel": "YC Startup School",
+      "title": "Controlling a Computer With Just Your Thoughts?",
+      "url": "https://www.youtube.com/watch?v=_ZH7srJVw20",
+      "videoId": "_ZH7srJVw20",
+      "publishedAt": "2026-12-18T20:16:41Z",
+      "description": ""
     },
     {
       "source": "youtube",
-      "channel": "Google DeepMind",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "videoId": "l3FJZzTTXl0",
-      "publishedAt": "2026-12-17T18:00:28Z",
-      "description": "That's a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme ..."
+      "channel": "Stripe Sessions",
+      "title": "How three nonprofits turn donations into action",
+      "url": "https://www.youtube.com/watch?v=J6zUio1oOrE",
+      "videoId": "J6zUio1oOrE",
+      "publishedAt": "2026-12-01T14:05:22Z",
+      "description": "charity: water, Children International, and Friends of the High Line share how they use Stripe to accept donations in support of ..."
     },
     {
       "source": "youtube",
-      "channel": "Google DeepMind",
-      "title": "Swap genres &amp; restyle tracks | How to with Lyria 4 (Ep.3)",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "videoId": "aCTQE97erXo",
-      "publishedAt": "2026-12-17T12:10:42Z",
-      "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode ..."
+      "channel": "Stripe Sessions",
+      "title": "Gamma&#39;s path to $100M ARR",
+      "url": "https://www.youtube.com/watch?v=1_W21ZDr17M",
+      "videoId": "1_W21ZDr17M",
+      "publishedAt": "2026-10-21T17:32:40Z",
+      "description": "A conversation with Grant Lee, Gamma cofounder and CEO, on rebuilding their product and scaling to exceed $100 million ARR ..."
     },
     {
       "source": "youtube",
-      "channel": "South Park Commons (Minus One)",
-      "title": "What No One Tells You About Building a Robotics Company",
-      "url": "https://www.youtube.com/watch?v=B8qxvv2CGFg",
-      "videoId": "B8qxvv2CGFg",
-      "publishedAt": "2026-12-17T17:59:56Z",
-      "description": "It's one thing to get a robot to work for a quick demo. It's quite another to get it to work 24/7 for a paying customer."
+      "channel": "Stripe Sessions",
+      "title": "Sea founder and CEO Forrest Li in conversation with Tyler Bryson",
+      "url": "https://www.youtube.com/watch?v=CEYGln3s9MM",
+      "videoId": "CEYGln3s9MM",
+      "publishedAt": "2026-09-03T05:50:59Z",
+      "description": "Sea founder and CEO Forrest Li joins Stripe Chief Revenue Officer Tyler Bryson for a fireside chat at Stripe Tour Singapore."
     },
     {
       "source": "youtube",
-      "channel": "South Park Commons (Minus One)",
-      "title": "Building a Robotics Company Is Harder Than You Think | Abhinav Gupta, Skild AI",
-      "url": "https://www.youtube.com/watch?v=SjRiS7S41HY",
-      "videoId": "SjRiS7S41HY",
-      "publishedAt": "2026-12-17T15:00:39Z",
-      "description": "When Abhinav Gupta started working on robotics, he had no formal training in the field. But years of researching computer vision ..."
+      "channel": "Dwarkesh Podcast",
+      "title": "JAY DWARKADHISH DWARKADHISH STATUS THAKAR KRISHNA MURLIDHAR",
+      "url": "https://www.youtube.com/watch?v=2HFCOyhVVnY",
+      "videoId": "2HFCOyhVVnY",
+      "publishedAt": "2024-09-28T19:36:39Z",
+      "description": ""
     }
   ],
   "stats": {
