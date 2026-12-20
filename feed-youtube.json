@@ -1,55 +1,37 @@
 {
-  "generatedAt": "2026-12-19T04:30:15.685Z",
+  "generatedAt": "2026-12-20T04:16:04.405Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Controlling a Computer With Just Your Thoughts?",
-      "url": "https://www.youtube.com/watch?v=_ZH7srJVw20",
-      "videoId": "_ZH7srJVw20",
-      "publishedAt": "2026-12-18T20:16:41Z",
-      "description": ""
+      "channel": "Figma Config",
+      "title": "Build with full context using Code Layers and Specs",
+      "url": "https://www.youtube.com/watch?v=ZjnmbxmmfPM",
+      "videoId": "ZjnmbxmmfPM",
+      "publishedAt": "2026-12-11T01:00:20Z",
+      "description": "Specs and code layers keep your research, requirements, designs, and prototypes together on the canvas, so every iteration ..."
     },
     {
       "source": "youtube",
-      "channel": "Stripe Sessions",
-      "title": "How three nonprofits turn donations into action",
-      "url": "https://www.youtube.com/watch?v=J6zUio1oOrE",
-      "videoId": "J6zUio1oOrE",
-      "publishedAt": "2026-12-01T14:05:22Z",
-      "description": "charity: water, Children International, and Friends of the High Line share how they use Stripe to accept donations in support of ..."
+      "channel": "Lex Fridman",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "videoId": "69lmLakvDdE",
+      "publishedAt": "2026-12-01T20:53:53Z",
+      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, ..."
     },
     {
       "source": "youtube",
-      "channel": "Stripe Sessions",
-      "title": "Gamma&#39;s path to $100M ARR",
-      "url": "https://www.youtube.com/watch?v=1_W21ZDr17M",
-      "videoId": "1_W21ZDr17M",
-      "publishedAt": "2026-10-21T17:32:40Z",
-      "description": "A conversation with Grant Lee, Gamma cofounder and CEO, on rebuilding their product and scaling to exceed $100 million ARR ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Stripe Sessions",
-      "title": "Sea founder and CEO Forrest Li in conversation with Tyler Bryson",
-      "url": "https://www.youtube.com/watch?v=CEYGln3s9MM",
-      "videoId": "CEYGln3s9MM",
-      "publishedAt": "2026-09-03T05:50:59Z",
-      "description": "Sea founder and CEO Forrest Li joins Stripe Chief Revenue Officer Tyler Bryson for a fireside chat at Stripe Tour Singapore."
-    },
-    {
-      "source": "youtube",
-      "channel": "Dwarkesh Podcast",
-      "title": "JAY DWARKADHISH DWARKADHISH STATUS THAKAR KRISHNA MURLIDHAR",
-      "url": "https://www.youtube.com/watch?v=2HFCOyhVVnY",
-      "videoId": "2HFCOyhVVnY",
-      "publishedAt": "2024-09-28T19:36:39Z",
-      "description": ""
+      "channel": "Lex Fridman",
+      "title": "Inside Taiwan&#39;s Night Markets &amp; AI Revolution w/ Jensen Huang &amp; Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
+      "videoId": "FGCP2F_7rQk",
+      "publishedAt": "2026-10-13T21:26:16Z",
+      "description": "I've been traveling the world a bit. One of the most incredible experiences was getting to visit Taiwan with Jensen Huang."
     }
   ],
   "stats": {
-    "youtubeVideos": 5
+    "youtubeVideos": 3
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
