@@ -1,37 +1,9 @@
 {
-  "generatedAt": "2026-12-21T04:45:05.590Z",
+  "generatedAt": "2026-12-22T05:59:48.098Z",
   "lookbackHours": 336,
-  "youtube": [
-    {
-      "source": "youtube",
-      "channel": "YC Startup School",
-      "title": "Building a Cargo Plane With No Pilot",
-      "url": "https://www.youtube.com/watch?v=_3gYwLZ-9Ms",
-      "videoId": "_3gYwLZ-9Ms",
-      "publishedAt": "2026-12-11T17:16:51Z",
-      "description": "Almost every American lives within 30 miles of an airport, but air cargo only reaches a few hundred of them. Everywhere else ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Sequoia AI Ascent",
-      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
-      "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
-      "videoId": "tRaFbDFBl_A",
-      "publishedAt": "2026-11-24T13:00:22Z",
-      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "videoId": "Ghu6Od2nCuA",
-      "publishedAt": "2026-12-20T21:24:17Z",
-      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic."
-    }
-  ],
+  "youtube": [],
   "stats": {
-    "youtubeVideos": 3
+    "youtubeVideos": 0
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
