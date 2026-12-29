@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-28T05:27:16.377Z",
+  "generatedAt": "2026-12-29T06:29:50.946Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
-      "channel": "Figma Config",
-      "title": "Build with full context using Code Layers and Specs",
-      "url": "https://www.youtube.com/watch?v=ZjnmbxmmfPM",
-      "videoId": "ZjnmbxmmfPM",
-      "publishedAt": "2026-12-11T01:00:20Z",
-      "description": "Specs and code layers keep your research, requirements, designs, and prototypes together on the canvas, so every iteration ..."
+      "channel": "YC Startup School",
+      "title": "A Robot Designed to Care for Your Loved Ones",
+      "url": "https://www.youtube.com/watch?v=G-b0y9UmtNA",
+      "videoId": "G-b0y9UmtNA",
+      "publishedAt": "2026-12-28T19:41:04Z",
+      "description": "Rhem Labs (F26) is building robots to help families care for their loved ones at home. Their first robot, Rhosie, is designed to bring ..."
+    },
+    {
+      "source": "youtube",
+      "channel": "Sequoia AI Ascent",
+      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
+      "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
+      "videoId": "tRaFbDFBl_A",
+      "publishedAt": "2026-11-24T13:00:22Z",
+      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, ..."
     },
     {
       "source": "youtube",
       "channel": "Lex Fridman",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
-      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "videoId": "69lmLakvDdE",
-      "publishedAt": "2026-12-01T20:53:53Z",
-      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "South Park Commons (Minus One)",
-      "title": "You Don&#39;t Need $100M to Build a Great Company",
-      "url": "https://www.youtube.com/watch?v=MmJDpey6W1I",
-      "videoId": "MmJDpey6W1I",
-      "publishedAt": "2026-12-14T18:37:31Z",
-      "description": "How much money do you really need to start a great company? Throughout their first year of building Sunday, their investor ..."
+      "title": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "videoId": "Ghu6Od2nCuA",
+      "publishedAt": "2026-12-20T21:24:17Z",
+      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic."
     }
   ],
   "stats": {
