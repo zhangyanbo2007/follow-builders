@@ -1,37 +1,19 @@
 {
-  "generatedAt": "2026-12-29T06:29:50.946Z",
+  "generatedAt": "2026-12-30T05:36:45.170Z",
   "lookbackHours": 336,
   "youtube": [
     {
       "source": "youtube",
       "channel": "YC Startup School",
-      "title": "A Robot Designed to Care for Your Loved Ones",
-      "url": "https://www.youtube.com/watch?v=G-b0y9UmtNA",
-      "videoId": "G-b0y9UmtNA",
-      "publishedAt": "2026-12-28T19:41:04Z",
-      "description": "Rhem Labs (F26) is building robots to help families care for their loved ones at home. Their first robot, Rhosie, is designed to bring ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Sequoia AI Ascent",
-      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
-      "url": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
-      "videoId": "tRaFbDFBl_A",
-      "publishedAt": "2026-11-24T13:00:22Z",
-      "description": "Noam Brown built the first AIs to beat top poker professionals, then concluded that game theory, the field his career was built on, ..."
-    },
-    {
-      "source": "youtube",
-      "channel": "Lex Fridman",
-      "title": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "videoId": "Ghu6Od2nCuA",
-      "publishedAt": "2026-12-20T21:24:17Z",
-      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic."
+      "title": "3 Founder Journeys From Taipei To Silicon Valley",
+      "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+      "videoId": "I0FtrWmzwQg",
+      "publishedAt": "2026-12-29T15:00:08Z",
+      "description": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three ..."
     }
   ],
   "stats": {
-    "youtubeVideos": 3
+    "youtubeVideos": 1
   },
   "errors": [
     "YouTube: Could not extract channel ID for AI Engineers World Fair (https://www.youtube.com/@AIEngineersWorld)"
